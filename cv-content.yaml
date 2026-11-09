@@ -83,16 +83,6 @@ cv:
           - "Devised training regimes that push athletes to excel as Head Coach of a 30-athlete squad, while maintaining a culture of mutual support and an open & positive club atmosphere."
           - "Improved safety & coaching performance by leveraging AI to create automated pre-outing briefings on weather conditions, crew experience, and past coaching points."
 
-      - company: "Igence Radar"
-        position: "Student Engineer"
-        start_date: "2011-06"
-        end_date: "2013-09"
-        location: "Malvern, UK"
-        summary: "_A spin-off defence contractor working radar hardware & algorithms_"
-        highlights:
-          - "Validated multi-sensor tracking algorithms using robotics, C-like NXC, and MATLAB."
-          - "Enabled on-site testing of radar hardware by mocking support systems in VHDL."
-
     projects:
       - name: "Oxford Rivers"
         summary: "_Node, Python, Django, & Celery with AWS EC2, RDS, SQS & S3_"
