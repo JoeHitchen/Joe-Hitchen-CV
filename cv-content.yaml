@@ -25,11 +25,11 @@ cv:
         summary: "_An insurance technology start-up working on claims reconstruction that formed in 2017 and found first commercial success in early 2020._
           _Our systems now handle 15,000 claims monthly across 35 global clients (including Allianz, Avis Budget Group & Pepsi) and capture approximately 45% of the Irish motor insurance market by claim volume._"
         highlights:
-          - "Architected, secured, and operationalised the company's sole commercial asset."
+          - "Architected, secured, and operated the company's sole commercial platform, from idea to production."
           - "Built & led a team of nine from scratch across five functions (development, data science, product & design, quality assurance, and technical operations), creating a loyal team culture with only one staff departure after their first anniversary over seven years."
           - "Created & drove the company's technical recruitment plan, including the simultaneous recruitment for four roles in December 2023 & January 2024, allowing us to replace external contractors and save £14,000/mo."
           - "Unblocked a £40,000/mo contract with a global top-three vehicle rental group by preparing technical & internal IT operations for SOC 2 audit within three months."
-          - "Implemented a product roadmap & planning function which delivered six flagship features annually, while maintaining the operational flexibility to handle urgent customer onboarding demands and continuous code/product improvement work."
+          - "Owned the product roadmap, explaining trade-offs to a non-technical C-suite and delivering six flagship features a year alongside urgent customer onboarding."
           - "Completed the technical onboarding, platform configuration, and integration set-up for ten customers within two months, following the surprise departure of our Head of Onboarding."
           - "Supported a key lead developer through his promotion to Head of Engineering, ensuring the continued success of him and the team; later preparing him for further responsibilities following my departure as CTO."
       
@@ -39,11 +39,12 @@ cv:
         end_date: "2025-11"
         location: "Remote"
         highlights:
-          - "Migrated platform infrastructure from AWS to Azure, to enable our inclusion in the Microsoft Accelerator Program, while simultaneously defining the stack in Terraform to allow robust customer data segregation through the deployment of multiple identical environments."
-          - "Designed & built an asynchronous task worker stack that monitors 17,000 connected devices every hour."
-          - "Boosted development throughput with the introduction of AI coding workflows in Cursor & Claude Code."
+          - "Launched six new dash cam integrations in three months, and built ingestion for third-party sources and legacy insurer systems without requiring architecture changes on their side."
+          - "Migrated infrastructure from AWS to Azure to join the Microsoft Accelerator Program, defining it in Terraform to ensure uniformity across 14 deployed environments."
+          - "Designed & built an asynchronous task worker stack that monitors 17,000 connected devices every hour using Python, Celery, Redis & Kubernetes."
+          - "Rolled out agentic workflows in Cursor & Claude Code across the team to speed up delivery, while holding AI-generated code to the same review standards as manually written code and not compromising on quality."
+          - "Cut the diagnosis time of production issues by providing developers and agents with read-only MCP access to cloud logs and metrics, with permission boundaries preventing access to sensitive data."
           - "Created technical and operational processes for managing & deploying platform changes automatically and eliminating recurring manual errors, at one point handling fourteen deployments in a week."
-          - "Improved developer productivity tracking & timesheet data quality by creating an AI tool chain which examines Jira activity and prompts developers for time allocations before feeding the data to sprint burndown & timesheet records."
 
       - company: "Xtract360"
         position: "Data Scientist"
@@ -87,7 +88,7 @@ cv:
       - name: "Oxford Rivers"
         summary: "_Node, Python, Django, & Celery with AWS EC2, RDS, SQS & S3_"
         highlights:
-          - "Built and maintain systems for real-time river monitoring based on open data from the EA & Thames Water, made fully available to the community for the public good."
+          - "Built and maintain systems for real-time river monitoring based on open data from the EA & Thames Water, made fully available to the community for the public good through both a website and an MCP server."
           - "Improved accuracy and precision in rowing safety management by devising an automatic, data-driven river flow measuring system; successfully driving the idea through an open RFP from University Sports Safety staff."
           - "Enabled better outing planning by creating an AI-assisted statistical projection mechanism to predict future river condition changes."
 
